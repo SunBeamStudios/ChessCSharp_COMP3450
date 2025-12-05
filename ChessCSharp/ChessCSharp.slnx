@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ChessCSharp/ChessCSharp.csproj" />
+  <Project Path="DebugExecutable/DebugExecutable.csproj" Id="88d858ee-e4a5-4841-a184-ce9f0dbf97a8" />
+</Solution>

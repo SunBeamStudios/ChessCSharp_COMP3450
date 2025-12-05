@@ -1,0 +1,9 @@
+Making sure the king can't move into check:
+e2 e3 b7 b6 h2 h3 c8 a6 (then whiteKing) e1 e2
+
+Fastest Checkmate:
+f2 f3 e7 e6 g2 g4 (queen to checkmate) d8 h4
+
+Checkmates:
+e2 e4 e7 e5 d1 h5 b8 c6 f1 c4 d7 d6 h5 f7
+e2 e4 e7 e5 f1 c4 d7 d6 g1 f3 c8 g4 b1 c3 h7 h6 f3 e5 g4 d1 c4 f7 e8 e7 c3 d5
